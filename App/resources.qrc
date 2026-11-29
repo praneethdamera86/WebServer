@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/">
+        <file>qml/MainWindow.qml</file>
+        <file>qml_common/UserFormField.qml</file>
+        <file>qml/UserManagement.qml</file>
+        <file>qml/ServiceServerConfig.qml</file>
+        <file>qml/ServerConfig.qml</file>
+        <file>qml/FtpConfig.qml</file>
+        <file>qml_common/Theme.qml</file>
+    </qresource>
+</RCC>
